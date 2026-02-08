@@ -1,0 +1,327 @@
+.events-page {
+  min-height: 100vh;
+}
+
+/* Event Hero Section - Valentine's Theme */
+.event-hero-section {
+  background: linear-gradient(135deg, rgba(255, 23, 68, 0.1) 0%, rgba(255, 64, 129, 0.1) 100%);
+  padding: 5rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.event-hero-section::before {
+  content: '♥';
+  position: absolute;
+  font-size: 400px;
+  color: rgba(255, 23, 68, 0.03);
+  top: -100px;
+  right: -100px;
+  transform: rotate(-15deg);
+  pointer-events: none;
+}
+
+.event-hero-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+  min-height: 500px;
+}
+
+.event-hero-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.event-hero-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #2d2d2d;
+}
+
+.event-title-accent {
+  font-size: 1.5rem;
+  color: #ff1744;
+  font-weight: 600;
+  display: block;
+}
+
+.event-title-highlight {
+  background: linear-gradient(135deg, #ff1744 0%, #ff4081 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.event-hero-description {
+  font-size: 1.125rem;
+  color: #666;
+  line-height: 1.8;
+  max-width: 500px;
+}
+
+.event-hero-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+/* Floating Hearts */
+.event-hero-decoration {
+  position: relative;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.floating-hearts {
+  position: relative;
+  width: 300px;
+  height: 300px;
+}
+
+.heart {
+  position: absolute;
+  font-size: 3rem;
+  color: #ff1744;
+  opacity: 0.3;
+  animation: float 4s ease-in-out infinite;
+}
+
+.heart-1 {
+  top: 20%;
+  left: 10%;
+  animation-delay: 0s;
+}
+
+.heart-2 {
+  top: 60%;
+  right: 20%;
+  animation-delay: 1s;
+  font-size: 4rem;
+}
+
+.heart-3 {
+  bottom: 30%;
+  left: 30%;
+  animation-delay: 2s;
+  font-size: 2.5rem;
+}
+
+.heart-4 {
+  top: 40%;
+  right: 10%;
+  animation-delay: 3s;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-20px) rotate(10deg);
+  }
+}
+
+/* Offers Section */
+.event-offers-section {
+  padding: 4rem 0;
+  background: white;
+}
+
+.event-section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #2d2d2d;
+  margin-bottom: 3rem;
+}
+
+.event-offers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.event-offer-card {
+  text-align: center;
+  padding: 2rem;
+  background: #fff5f8;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.event-offer-card:hover {
+  border-color: #ffc1d4;
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(255, 23, 68, 0.15);
+}
+
+.offer-icon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.event-offer-card h3 {
+  color: #2d2d2d;
+  margin-bottom: 0.5rem;
+}
+
+.event-offer-card p {
+  color: #666;
+  margin: 0;
+}
+
+/* Featured Products */
+.event-featured-section {
+  padding: 4rem 0;
+  background: #fff5f8;
+}
+
+.event-title-decoration {
+  color: #ff1744;
+  font-size: 2rem;
+  margin: 0 1rem;
+}
+
+.event-featured-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.event-featured-cta {
+  text-align: center;
+}
+
+/* Valentine's Banner */
+.event-banner {
+  background: linear-gradient(135deg, #ff1744 0%, #ff4081 100%);
+  color: white;
+  padding: 4rem 0;
+  margin-top: 4rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.event-banner::before,
+.event-banner::after {
+  content: '♥';
+  position: absolute;
+  font-size: 200px;
+  opacity: 0.1;
+  pointer-events: none;
+}
+
+.event-banner::before {
+  top: -50px;
+  left: -50px;
+  transform: rotate(-15deg);
+}
+
+.event-banner::after {
+  bottom: -50px;
+  right: -50px;
+  transform: rotate(15deg);
+}
+
+.event-banner-content {
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.event-banner-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: white;
+}
+
+.event-banner-content p {
+  font-size: 1.125rem;
+  margin-bottom: 2rem;
+  opacity: 0.95;
+}
+
+/* Event Note */
+.event-note-section {
+  padding: 3rem 0;
+  background: white;
+}
+
+.event-note {
+  background: #fffbf5;
+  border-left: 4px solid #d4af37;
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+.event-note-text {
+  margin: 0;
+  color: #666;
+  line-height: 1.6;
+}
+
+.event-note-text strong {
+  color: #2d2d2d;
+}
+
+/* Responsive */
+@media (max-width: 968px) {
+  .event-hero-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .event-hero-text {
+    align-items: center;
+  }
+
+  .event-hero-title {
+    font-size: 2.5rem;
+  }
+
+  .event-hero-description {
+    margin: 0 auto;
+  }
+
+  .event-hero-decoration {
+    display: none;
+  }
+
+  .event-offers-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .event-featured-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .event-hero-section {
+    padding: 3rem 0;
+  }
+
+  .event-hero-title {
+    font-size: 2rem;
+  }
+
+  .event-title-accent {
+    font-size: 1.2rem;
+  }
+
+  .event-section-title {
+    font-size: 2rem;
+  }
+
+  .event-banner-content h2 {
+    font-size: 2rem;
+  }
+}

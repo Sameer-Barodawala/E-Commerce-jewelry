@@ -1,0 +1,21 @@
+# FILE PATH: frontend/.dockerignore
+#
+# EXPLANATION:
+# Tells Docker which files to ignore when building the frontend image.
+# Excludes development files and build artifacts.
+
+node_modules
+npm-debug.log
+.git
+.gitignore
+README.md
+.DS_Store
+*.log
+.vscode
+.idea
+build
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+coverage
